@@ -1,0 +1,19 @@
+@use "./design" as *;
+
+*,
+*::before,
+*::after {
+  margin: 0;
+}
+
+body {
+  background-color: $grey-500;
+}
+
+h1 {
+  @include text-preset-1;
+}
+
+p {
+  @include text-preset-2-med;
+}

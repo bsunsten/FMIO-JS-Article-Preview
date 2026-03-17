@@ -1,0 +1,38 @@
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/manrope.regular.otf");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope Bold";
+  src: url("../fonts/manrope.bold.otf");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope Medium";
+  src: url("../fonts/manrope.medium.otf");
+  font-display: swap;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+}
+
+body {
+  background-color: #6e8098;
+}
+
+h1 {
+  font-family: "Manrope Bold";
+  font-size: 1.5rem;
+  line-height: 130%;
+  letter-spacing: 0.016rem;
+}
+
+p {
+  font-family: "Manrope Medium";
+  font-size: 0.813rem;
+  line-height: 140%;
+  letter-spacing: 0.12%;
+}/*# sourceMappingURL=styles.css.map */

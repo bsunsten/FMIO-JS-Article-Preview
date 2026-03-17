@@ -1,0 +1,62 @@
+//Design tokens, colors, etc
+
+$white: #ffffff;
+
+//GREY
+$grey-900: #48556a;
+$grey-500: #6e8098;
+$grey-400: #9daec2;
+$grey-200: #ecf2f8;
+
+//FONTS
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/manrope.regular.otf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Manrope Bold";
+  src: url("../fonts/manrope.bold.otf");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Manrope Medium";
+  src: url("../fonts/manrope.medium.otf");
+  font-display: swap;
+}
+
+//Text Presets
+@mixin text-preset-1($color: $grey-900) {
+  font-family: "Manrope Bold";
+  font-size: 1.5rem;
+  line-height: 130%;
+  letter-spacing: 0.016rem;
+  color: $color;
+}
+
+@mixin text-preset-2-med($color: $grey-900) {
+  font-family: "Manrope Medium";
+  font-size: 0.813rem;
+  line-height: 140%;
+  letter-spacing: 0.12%;
+  color: $color;
+}
+
+@mixin text-preset-2-bold($color: $grey-900) {
+  font-family: "Manrope Bold";
+  font-size: 0.813rem;
+  line-height: 140%;
+  letter-spacing: 0.12%;
+  color: $color;
+}
+
+@mixin text-preset-3($color: $grey-900) {
+  font-family: "Manrope";
+  font-size: 0.813rem;
+  line-height: 140%;
+  letter-spacing: 25%;
+  color: $color;
+}

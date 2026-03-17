@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Manrope";
+  src: url("../fonts/manrope.regular.otf");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope Bold";
+  src: url("../fonts/manrope.bold.otf");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Manrope Medium";
+  src: url("../fonts/manrope.medium.otf");
+  font-display: swap;
+}/*# sourceMappingURL=design.css.map */
