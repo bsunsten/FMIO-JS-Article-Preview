@@ -90,6 +90,10 @@ p {
     filter: brightness(500%);
   }
 }
+#share-btn:active {
+  background-color: $grey-400;
+  box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
 
 #btn-icon.active {
   filter: brightness(500%);
